@@ -11,10 +11,16 @@ Konuları aşağıdaki sırayı takip ederek öğrenmeniz önerilir:
     *   [.NET Nedir?](WhatsDotNet.md)
     *   [.NET Gelişim Süreci](AboutDotNet.md)
 2.  **[IntroductionToCSharp](IntroductionToCSharp/):** C# programlama dilinin temel yapısı ve giriş.
-3.  **[EscapeCharacters](EscapeCharacters/):** Kaçış karakterleri ve metin biçimlendirme.
-4.  **[Variables](Variables/):** Veri tipleri, değişkenler ve sabitler.
-5.  **[TypeCasting](TypeCasting/):** Bilinçli ve bilinçsiz tür dönüşümleri.
+3.  **[EscapeCharacters](EscapeCharacters/):** Kaçış karakterleri ve metin biçimlendirme. [📝 Notlar](EscapeCharacters/Notes.md)
+4.  **[Variables](Variables/):** Veri tipleri, değişkenler ve sabitler. [📝 Notlar](Variables/Notes.md)
+5.  **[TypeCasting](TypeCasting/):** Bilinçli ve bilinçsiz tür dönüşümleri. [📝 Notlar](TypeCasting/Notes.md)
 6.  **[RecapDemo001](RecapDemo001/):** Öğrenilen konuları pekiştirmek için temel bir pratik uygulaması.
+7.  **[ArithmeticOperators](ArithmeticOperators/):** Matematiksel operatörler ve işlem önceliği. [📝 Notlar](ArithmeticOperators/Notes.md)
+8.  **[ComparisonOperators](ComparisonOperators/):** Karşılaştırma operatörleri ve veri tipleri. [📝 Notlar](ComparisonOperators/Notes.md)
+9.  **[LogicalOperators](LogicalOperators/):** Mantıksal operatörler. [📝 Notlar](LogicalOperators/Notes.md)
+10. **[BitwiseOperators](BitwiseOperators/):** Bitsel operatörler. [📝 Notlar](BitwiseOperators/Notes.md)
+11. **[BooleanDataType](BooleanDataType/):** Boolean veri tipi. [📝 Notlar](BooleanDataType/Notes.md)
+12. **[Conditionals](Conditionals/):** Koşullu ifadeler (if-else, switch). [📝 Notlar](Conditionals/Notes.md)
 
 ## 🎯 Reponun Amacı
 

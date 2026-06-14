@@ -4,9 +4,16 @@
     <File Path="What's.NET.txt" />
     <File Path="What'sC#.txt" />
   </Folder>
+  <Project Path="ArithmeticOperators/ArithmeticOperators.csproj" Id="1dbb10c9-e83c-4d81-a526-d2806d3a70b2" />
+  <Project Path="BitwiseOperators/BitwiseOperators.csproj" Id="60a0cf81-e1cb-4b23-8c4a-4f565f49b5f0" />
+  <Project Path="BooleanDataType/BooleanDataType.csproj" Id="9b61e88d-8468-434d-8986-8cf01aa23759" />
+  <Project Path="ComparisonOperators/ComparisonOperators.csproj" Id="80d8b025-3d8e-4c3b-87a2-aac3e0d395a3" />
+  <Project Path="Conditionals/Conditionals.csproj" Id="48e4c611-5588-4aef-89d6-706db7657324" />
   <Project Path="EscapeCharacters/EscapeCharacters.csproj" Id="f6d05cd1-f8b9-44cf-8e51-18153c508718" />
-  <Project Path="IntroductionToC#/IntroductionToC#.csproj" Id="545a6efb-c985-4e86-9e40-ed642fa081e7" />
+  <Project Path="IntroductionToCSharp/IntroductionToCSharp.csproj" Id="05d650c8-c77c-4629-aaf5-8acc69a58b60" />
+  <Project Path="LogicalOperators/LogicalOperators.csproj" Id="afa3f6b1-7306-4ea9-8a6c-fa709c44da05" />
   <Project Path="RecapDemo001/RecapDemo001.csproj" Id="0049b4d2-ce06-464b-b105-4488bb9776f6" />
+  <Project Path="RecapDemo002/RecapDemo002.csproj" Id="665db297-6d7f-46eb-bbbd-8efdcccbdf77" />
   <Project Path="TypeCasting/TypeCasting.csproj" Id="35973c7e-003f-4af3-a70f-0527fe83dc33" />
   <Project Path="Variables/Variables.csproj" Id="c182aaa2-f72a-416a-a312-2ead2fa69c41" />
 </Solution>
